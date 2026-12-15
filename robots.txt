@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scalestack-lab.github.io/portus-ops-citadel/sitemap.xml

@@ -2,7 +2,7 @@
 
 Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.co.za](https://ops.portus.co.za/?utm_source=github_pages&utm_medium=citadel&utm_campaign=portus_ops)**
 
-## Indexed Benchmarks (32)
+## Indexed Benchmarks (34)
 
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261223-0515.html)
@@ -11,12 +11,14 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261220-0500.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261219-2055.html)
 - [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync.html)
+- [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync-20261223-1329.html)
 - [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync-20261221-0525.html)
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead.html)
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead-20261219-0500.html)
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing.html)
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing-20261221-2105.html)
 - [GoHighLevel vs. ClickFunnels + Pipedrive (2026): Full Agency Margin & TCO Audit](https://scalestack-lab.github.io/portus-ops-citadel/guides/gohighlevel-vs-clickfunnels-pipedrive-2026.html)
+- [GoHighLevel vs. ClickFunnels + Pipedrive (2026): Full Agency Margin & TCO Audit](https://scalestack-lab.github.io/portus-ops-citadel/guides/gohighlevel-vs-clickfunnels-pipedrive-2026-20261221-0438.html)
 - [GoHighLevel vs. ClickFunnels + Pipedrive (2026): Full Agency Margin & TCO Audit](https://scalestack-lab.github.io/portus-ops-citadel/guides/gohighlevel-vs-clickfunnels-pipedrive-2026-20261219-0417.html)
 - [Replacing Brittle Multi-Tool Zapier Chains With Native CRM Workflows & AI Voice Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/eliminating-zapier-webhook-fragility.html)
 - [Replacing Brittle Multi-Tool Zapier Chains With Native CRM Workflows & AI Voice Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/eliminating-zapier-webhook-fragility-20261221-1223.html)

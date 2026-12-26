@@ -2,7 +2,7 @@
 
 Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.co.za](https://ops.portus.co.za/?utm_source=github_pages&utm_medium=citadel&utm_campaign=portus_ops)**
 
-## Indexed Benchmarks (42)
+## Indexed Benchmarks (44)
 
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261224-1329.html)
@@ -12,11 +12,13 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261220-0500.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261219-2055.html)
 - [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync.html)
+- [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync-20261226-0509.html)
 - [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync-20261223-1329.html)
 - [How to Connect ElevenLabs Conversational Voice AI to GoHighLevel Calendars via Webhooks](https://scalestack-lab.github.io/portus-ops-citadel/guides/webhook-voice-calendar-sync-20261221-0525.html)
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead.html)
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead-20261219-0500.html)
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing.html)
+- [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing-20261225-2100.html)
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing-20261221-2105.html)
 - [24/7 Legal Intake & Conflict-Check Automation Using Conversational Voice AI + Unified CRM](https://scalestack-lab.github.io/portus-ops-citadel/guides/law-firm-24-7-intake-automation-20261219-2004.html)
 - [HVAC, Roofing & Plumbing Lead Conversion: Sub-5-Second AI Voice & SMS Dispatch Benchmarks](https://scalestack-lab.github.io/portus-ops-citadel/guides/home-services-speed-to-lead-benchmark.html)

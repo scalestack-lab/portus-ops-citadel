@@ -2,7 +2,7 @@
 
 Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.co.za](https://ops.portus.co.za/?utm_source=github_pages&utm_medium=citadel&utm_campaign=portus_ops)**
 
-## Indexed Benchmarks (48)
+## Indexed Benchmarks (50)
 
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261224-1329.html)
@@ -22,6 +22,7 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing-20261227-0513.html)
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing-20261225-2100.html)
 - [Deploying 32-Language Inbound AI Voice Agents for Legal, Dental, and Home-Service Clinics](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-inbound-call-routing-20261221-2105.html)
+- [24/7 Legal Intake & Conflict-Check Automation Using Conversational Voice AI + Unified CRM](https://scalestack-lab.github.io/portus-ops-citadel/guides/law-firm-24-7-intake-automation.html)
 - [24/7 Legal Intake & Conflict-Check Automation Using Conversational Voice AI + Unified CRM](https://scalestack-lab.github.io/portus-ops-citadel/guides/law-firm-24-7-intake-automation-20261220-0418.html)
 - [24/7 Legal Intake & Conflict-Check Automation Using Conversational Voice AI + Unified CRM](https://scalestack-lab.github.io/portus-ops-citadel/guides/law-firm-24-7-intake-automation-20261219-2004.html)
 - [HVAC, Roofing & Plumbing Lead Conversion: Sub-5-Second AI Voice & SMS Dispatch Benchmarks](https://scalestack-lab.github.io/portus-ops-citadel/guides/home-services-speed-to-lead-benchmark.html)
@@ -47,6 +48,7 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261218-0510.html)
 - [Replacing a $642/Month Fragmented Agency Tool Stack With GoHighLevel + ElevenLabs](https://scalestack-lab.github.io/portus-ops-citadel/guides/agency-saas-consolidation-math.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery.html)
+- [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261227-1319.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261225-0520.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261221-1331.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261220-2118.html)

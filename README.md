@@ -2,7 +2,7 @@
 
 Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.co.za](https://ops.portus.co.za/?utm_source=github_pages&utm_medium=citadel&utm_campaign=portus_ops)**
 
-## Indexed Benchmarks (58)
+## Indexed Benchmarks (60)
 
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261224-1329.html)
@@ -40,6 +40,8 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Integrating ElevenLabs Conversational Voice Agents With CRM Pipelines & Booking Calendars](https://scalestack-lab.github.io/portus-ops-citadel/guides/elevenlabs-sip-trunk-crm-integration-20261219-1207.html)
 - [AI Phone Receptionist Economics for Dental & MedSpa Clinics: Recovering Missed After-Hours Calls](https://scalestack-lab.github.io/portus-ops-citadel/guides/dental-clinic-ai-receptionist-roi.html)
 - [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint.html)
+- [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint-20261230-0521.html)
+- [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint-20261229-2107.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261227-2058.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261226-1316.html)

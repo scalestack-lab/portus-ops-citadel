@@ -2,7 +2,7 @@
 
 Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.co.za](https://ops.portus.co.za/?utm_source=github_pages&utm_medium=citadel&utm_campaign=portus_ops)**
 
-## Indexed Benchmarks (64)
+## Indexed Benchmarks (66)
 
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261224-1329.html)
@@ -19,6 +19,7 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead.html)
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead-20261226-2057.html)
 - [Sub-5-Second Speed-to-Lead Architecture: Automating Missed-Call SMS & AI Voice Triage](https://scalestack-lab.github.io/portus-ops-citadel/guides/sub-5-second-speed-to-lead-20261219-0500.html)
+- [White-Label SaaS Rebilling Math: Scaling From $1,500 to $8,000/Mo Recurring Margin](https://scalestack-lab.github.io/portus-ops-citadel/guides/saas-mode-rebilling-profit-model-20261220-1206.html)
 - [White-Label SaaS Rebilling Math: Scaling From $1,500 to $8,000/Mo Recurring Margin](https://scalestack-lab.github.io/portus-ops-citadel/guides/saas-mode-rebilling-profit-model-20261218-2014.html)
 - [Capturing Non-English & Bilingual Inbound Leads Automatically With 32-Language Voice AI](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-voice-ai-lead-capture.html)
 - [Capturing Non-English & Bilingual Inbound Leads Automatically With 32-Language Voice AI](https://scalestack-lab.github.io/portus-ops-citadel/guides/multilingual-voice-ai-lead-capture-20261218-1214.html)
@@ -46,6 +47,7 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint-20261230-0521.html)
 - [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint-20261229-2107.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark.html)
+- [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261231-1327.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261227-2058.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261226-1316.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261225-1321.html)

@@ -2,7 +2,7 @@
 
 Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.co.za](https://ops.portus.co.za/?utm_source=github_pages&utm_medium=citadel&utm_campaign=portus_ops)**
 
-## Indexed Benchmarks (70)
+## Indexed Benchmarks (72)
 
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing.html)
 - [White-Label SaaS Unit Economics: Packaging $297–$497/Month AI Voice Retainers for SMBs](https://scalestack-lab.github.io/portus-ops-citadel/guides/white-label-ai-receptionist-pricing-20261224-1329.html)
@@ -51,6 +51,7 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint-20261230-0521.html)
 - [Zero-Zapier Agency Operations: Native CRM, SMS, Stripe Rebilling & Voice AI in One Hub](https://scalestack-lab.github.io/portus-ops-citadel/guides/crm-pipeline-automation-blueprint-20261229-2107.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark.html)
+- [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20270101-2101.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261231-1327.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261227-2058.html)
 - [Voice AI Latency & Conversion Benchmarks: Why Sub-Second Turn-Taking Doubles Booked Appointments](https://scalestack-lab.github.io/portus-ops-citadel/guides/ai-voice-latency-conversion-benchmark-20261226-1316.html)
@@ -65,6 +66,7 @@ Interactive ROI Calculator & Unified CRM + Voice AI Hub: **[https://ops.portus.c
 - [Replacing a $642/Month Fragmented Agency Tool Stack With GoHighLevel + ElevenLabs](https://scalestack-lab.github.io/portus-ops-citadel/guides/agency-saas-consolidation-math.html)
 - [Replacing a $642/Month Fragmented Agency Tool Stack With GoHighLevel + ElevenLabs](https://scalestack-lab.github.io/portus-ops-citadel/guides/agency-saas-consolidation-math-20261230-1327.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery.html)
+- [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20270102-0511.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261229-0604.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261228-2103.html)
 - [Eliminating After-Hours Lead Leakage: 24/7 Conversational AI Intake vs. Traditional Answering Services](https://scalestack-lab.github.io/portus-ops-citadel/guides/after-hours-voicemail-recovery-20261228-1335.html)
